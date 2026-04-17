@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wordly Dictionary</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="app">
+      <button id="theme-toggle">🌙</button>
+
+      <div class="hero-section">
+        <h1>Wordly</h1>
+        <h3>Dictionary</h3>
+        <hr />
+        <p>
+          Explore the richness of language. Search for words, discover meanings,
+          and build your personal vocabulary collection.
+        </p>
+        <hr />
+      </div>
+
+      <form id="search-form" class="search-box">
+        <div class="input-wrapper">
+          <input id="word-input" type="text" placeholder="Search a word..." />
+          <button type="submit">Search</button>
+        </div>
+      </form>
+
+      <div id="result" class="result-container">
+        <p class="placeholder">Your word definition will appear here...</p>
+      </div>
+
+      <div id="error-message"></div>
+
+      <section class="card saved-card">
+        <div class="card-header">
+          <span class="icon">📌</span>
+          <h2>Saved Words</h2>
+        </div>
+
+        <div class="card-body">
+          <ul id="favorites-list"></ul>
+
+          <div class="empty-state">
+            <p>No saved words yet</p>
+            <small>Click bookmark to save words</small>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
